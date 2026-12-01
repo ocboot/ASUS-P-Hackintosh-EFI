@@ -1,0 +1,28 @@
+{
+  "repo": "ASUS-P-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "ASUS P",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ASUS P (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "asus"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/ASUS/P/P453UJ",
+      "slug": "asus-p453uj-efi",
+      "title_en": "ASUS P453UJ",
+      "folder": "ASUS-P453UJ",
+      "version": "1.0.8"
+    }
+  ]
+}
