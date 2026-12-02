@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **ASUS P453UJ** — [EFI Download](https://github.com/ocboot/ASUS-P-Hackintosh-EFI/releases/download/latest/ASUS-P453UJ-EFI.7z) · [Details](https://ocboot.com/asus-p453uj-efi/)
+- **ASUS P453UJ** — [EFI Download](https://github.com/ocboot/ASUS-P-Hackintosh-EFI/releases/download/latest/ASUS-P453UJ-EFI.7z) · [Details](https://ocboot.com/asus-p453uj-hackintosh-efi/)
 
 ## Installation Guide
 
